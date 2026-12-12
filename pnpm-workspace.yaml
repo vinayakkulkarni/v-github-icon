@@ -4,7 +4,3 @@ packages:
 allowBuilds:
   esbuild: true
   workerd: true
-
-minimumReleaseAgeExclude:
-  - '@tsdown/css@0.23.2'
-  - tsdown@0.23.2
